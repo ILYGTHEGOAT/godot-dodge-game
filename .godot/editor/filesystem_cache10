@@ -1,0 +1,8 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1784543327
+main.gd::GDScript::8808255609088420421::1784542916::0::1::::<>Node2D<><>0<>0<><>::
+main.tscn::PackedScene::-1::1784542920::0::1::::<><><>0<>0<><>::res://player.tscn<>res://main.gd<>res://obstacle.tscn
+obstacle.gd::GDScript::3466427222110919358::1784542907::0::1::::<>Area2D<><>0<>0<><>::
+obstacle.tscn::PackedScene::-1::1784542908::0::1::::<><><>0<>0<><>::res://obstacle.gd
+player.gd::GDScript::3278089388317283560::1784542901::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::-1::1784542902::0::1::::<><><>0<>0<><>::res://player.gd
